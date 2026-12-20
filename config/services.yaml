@@ -42,7 +42,6 @@ services:
     # this creates a service per class whose id is the fully-qualified class name
     App\:
         resource: '../src/'
-<<<<<<< ours
         exclude:
             - '../src/DependencyInjection/'
             - '../src/Entity/'
@@ -50,8 +49,6 @@ services:
     App\Service\PayPlugService:
         arguments:
             $secretKey: '%payplug.secret_key%'
-=======
->>>>>>> theirs
 
     # add more service definitions when explicit configuration is needed
     # please note that last definitions always *replace* previous ones

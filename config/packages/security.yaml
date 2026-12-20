@@ -10,12 +10,13 @@ security:
             entity:
                 class: App\Entity\User
                 property: email
-        users_in_memory: { memory: null }
+        # users_in_memory: { memory: null }
 
     firewalls:
         login:
             pattern: ^/api/login
             stateless: true
+            provider: app_user_provider # <-- Ajoutez cette ligne
             json_login:
                 check_path: /api/login_check
                 success_handler: lexik_jwt_authentication.handler.authentication_success
