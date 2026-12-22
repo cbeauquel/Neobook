@@ -17,11 +17,11 @@ final class AdminAddBookControllerTest extends PantherTestCase
         $client = self::createPantherClient([
             'browser' => PantherTestCase::CHROME,
             'external_base_uri' => 'http://127.0.0.1:8000',
-            // 'chrome_options' => [
-            //     '--no-sandbox',
-            //     '--disable-dev-shm-usage',
-            //     '--headless', // utile même si implicite
-            // ],
+            'chrome_options' => [
+                '--no-sandbox',
+                '--disable-dev-shm-usage',
+                '--headless', // utile même si implicite
+            ],
         ]);
 
         $client->getWebDriver()->manage()->window()->setSize(new WebDriverDimension(1920, 1080));
