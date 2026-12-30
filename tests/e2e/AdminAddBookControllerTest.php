@@ -83,7 +83,7 @@ final class AdminAddBookControllerTest extends PantherTestCase
         $crawler->filter('input[name="book[formats][0][ISBN]"]')->sendKeys('9799999999999');
         $crawler->filter('input[name="book[formats][0][priceHT]"]')->sendKeys('9.99');
         $crawler->filter('input[name="book[formats][0][priceTTC]"]')->sendKeys('10.04');
-        $client->getWebDriver()->findElement(WebDriverBy::cssSelector('input[name="book[formats][0][tvaRate]"][value="1"]'))->click();
+        $client->getWebDriver()->findElement(WebDriverBy::cssSelector('input[name="book[formats][0][tvaRate]"][value="3"]'))->click();
         
         $crawler->filter('input[name="book[formats][0][duration]"]')->sendKeys('240');
         $crawler->filter('input[name="book[formats][0][wordsCount]"]')->sendKeys('9999');
@@ -91,7 +91,7 @@ final class AdminAddBookControllerTest extends PantherTestCase
         $crawler->filter('input[name="book[formats][0][fileSize]"]')->sendKeys('2.5');
         $crawler->filter('input[name="book[formats][0][filePath]"]')->sendKeys('test.fr/test.epub');
         $crawler->filter('input[name="book[formats][0][bookExtract]"]')->sendKeys('test.fr/extract.epub');
-        $client->getWebDriver()->findElement(WebDriverBy::cssSelector('input[name="book[formats][0][type]"][value="1"]'))->click();
+        $client->getWebDriver()->findElement(WebDriverBy::cssSelector('input[name="book[formats][0][type]"][value="3"]'))->click();
 
         // Submit the form via native JS to ensure all bindings are respected
         $client->executeScript('document.querySelector("form[name=book]").submit()');
