@@ -45,11 +45,11 @@ class Order
     private ?Basket $basket = null;
 
     #[Assert\NotBlank]
-    #[ORM\Column(type: 'decimal', precision: 4, scale: 2)]
+    #[ORM\Column(type: 'decimal', precision: 6, scale: 2)]
     private ?string $TotalHT = null;
 
     #[Assert\NotBlank]
-    #[ORM\Column(type: 'decimal', precision: 4, scale: 2)]
+    #[ORM\Column(type: 'decimal', precision: 6, scale: 2)]
     private ?string $TotalTTC = null;
 
     public function getId(): ?int
