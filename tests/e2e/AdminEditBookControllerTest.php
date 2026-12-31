@@ -61,7 +61,7 @@ final class AdminEditBookControllerTest extends PantherTestCase
         // $crawler->filter('input[name="book[formats][0][ISBN]"]')->sendKeys('9799999999999');
         // $crawler->filter('input[name="book[formats][0][priceHT]"]')->sendKeys('9.99');
         // $crawler->filter('input[name="book[formats][0][priceTTC]"]')->sendKeys('10.04');
-        // $client->getWebDriver()->findElement(WebDriverBy::cssSelector('input[name="book[formats][0][tvaRate]"][value="1"]'))->click();
+        $client->getWebDriver()->findElement(WebDriverBy::cssSelector('input[name="book[formats][0][tvaRate]"][value="1"]'))->click();
         
         // $crawler->filter('input[name="book[formats][0][duration]')->sendKeys('240');
         // $crawler->filter('input[name="book[formats][0][wordsCount]')->sendKeys('9999');

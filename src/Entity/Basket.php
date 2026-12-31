@@ -37,11 +37,11 @@ class Basket
     private Collection $formats;
 
     #[Assert\NotBlank]
-    #[ORM\Column(type: 'decimal', precision: 4, scale: 2)]
+    #[ORM\Column(type: 'decimal', precision: 6, scale: 2)]
     private ?string $totalHT = null;
 
     #[Assert\NotBlank()]
-    #[ORM\Column(type: 'decimal', precision: 4, scale: 2)]
+    #[ORM\Column(type: 'decimal', precision: 6, scale: 2)]
     private ?string $totalTTC = null;
 
     #[ORM\Column(type: 'string', enumType: BasketStatus::class)]
